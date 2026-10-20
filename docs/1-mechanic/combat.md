@@ -47,6 +47,7 @@
 ## Reaction `APPROVED`
 - Action ที่ทำงานเมื่อเกิดเหตุการณ์ตรงตามเงื่อนไข
 - Cost: 1 RP (RP → `character.md`)
+- RP ฟื้นเต็มตอนเริ่ม turn ของตัวเอง
 - Reaction แต่ละอันนิยามเงื่อนไขและผลเอง (เป็น action หรือ Technique ก็ได้)
 
 | Reaction | เงื่อนไข | ผล |
@@ -98,6 +99,11 @@
 | โจมตีด้วย item แล้วโดน (พลาด = ไม่เสีย; Art → `technique.md`) | item นั้น durability −1 |
 | ถูกโจมตีโดนขณะสวมเกราะ (แม้ Armor กันได้หมด, Critical ก็ −1) | เกราะ durability −1 |
 | Parry | อุปกรณ์ที่ใช้ durability −1 (→ Parry) |
+
+## Grid `APPROVED`
+- ช่องสี่เหลี่ยม
+- แนวทแยง = 1 ช่อง
+- ระยะทั้งหมด (Movement, Ranged, Reach ฯลฯ) นับเป็นช่อง
 
 ## Movement action `APPROVED`
 - Movement ฟรี: ดู `character.md`

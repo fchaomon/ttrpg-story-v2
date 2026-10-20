@@ -27,6 +27,7 @@
 - น้ำหนักที่แบก = item ในกระเป๋า + เครื่องประดับ (item ที่สวมใส่อื่นไม่นับ)
 - น้ำหนักที่แบก > Carry Capacity (→ `character.md`) → ติด Encumbered (→ `combat.md`)
 - ทุก item มีน้ำหนัก รวมของใช้สิ้นเปลือง
+- ของใช้สิ้นเปลือง: ซ้อนในช่องเดียวกันได้ถึงจำนวนสูงสุดที่ item กำหนด → น้ำหนักนับตามช่อง
 
 | น้ำหนัก | ช่อง |
 |---|---|
@@ -35,8 +36,12 @@
 | หนัก | 3 |
 | หนักมาก | 4 |
 
+## เงิน `APPROVED`
+- สกุลเดียว (ชื่อตาม setting)
+- ไม่มีน้ำหนัก ไม่ใช้ช่อง inventory
+
 ## ซ่อม `APPROVED`
-- ร้านช่าง: จ่ายเงิน
+- ร้านช่าง: จ่ายเงิน (ค่าซ่อม: GM / setting module กำหนด)
 - Skill ที่ให้ action ซ่อมเอง (อาจมี Skill เสริมประสิทธิภาพ)
 
 ## Weapon template `APPROVED`
@@ -47,6 +52,7 @@
 | Action type ของการโจมตี | แต่ละอาวุธกำหนดเอง |
 | Durability | — |
 | น้ำหนัก | ตามตารางน้ำหนัก |
+| มูลค่า | setting module กำหนด |
 | Properties | ดูด้านล่าง |
 
 ## Weapon properties `APPROVED`
@@ -74,6 +80,7 @@
 | Armor | benchmark → `combat.md` |
 | Durability | — |
 | น้ำหนัก | ตามตารางน้ำหนัก |
+| มูลค่า | setting module กำหนด |
 | Properties | ดูด้านล่าง |
 
 ## Armor properties `APPROVED`

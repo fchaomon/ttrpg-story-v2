@@ -54,7 +54,7 @@
 - เลือกตอนสร้าง character
 - ผลของ Class (ตาม P6):
   - ตอนสร้าง character: ได้ item ติดตัว + Skill set ของ Class (เฉพาะ Class ที่เลือกตอนสร้าง)
-  - เรียน Skill ของ Class ที่มีอยู่ปัจจุบันได้
+  - เรียน Skill ได้เฉพาะของ Class ปัจจุบัน (ตัวเดียว ไม่ใช่ทุก Class ที่เคยได้)
 - หลังสร้าง character: เปลี่ยน Class / มีหลาย Class / ลำดับขั้น Class และสิ่งที่ได้ → GM assign ให้ character โดยตรง (ตาม setting และความต้องการของ GM)
 
 ## Skill `APPROVED`
