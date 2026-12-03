@@ -35,6 +35,17 @@
 
 - ปัดป้องด้วยอุปกรณ์ → ดู Parry
 
+## Natural attack `APPROVED`
+- Action โจมตีด้วยร่างกาย (เช่น ต่อย ข่วน กัด) ได้จาก Skill / Lineage → ไม่ใช่ item (สวมใส่ / ถอด / พัง ไม่ได้)
+- Field: เหมือน Weapon template (→ `item.md`) ยกเว้น durability, น้ำหนัก, มูลค่า
+- ใช้กฎเดียวกับการโจมตีด้วยอาวุธ (Attack Roll, Damage, Style, properties, Parry, ฉวยโอกาสโจมตี, Art) ยกเว้นไม่เสีย durability
+- Property เพิ่ม: ต้องใช้มือว่าง (แต่ละ Natural attack เลือกมี / ไม่มี)
+- Skill ที่ให้ Natural attack รวม Proficiency ของท่านั้นในตัว
+
+| Natural attack พื้นฐาน (ทุก character) | ค่า |
+|---|---|
+| ต่อย | d4, Style Power, Normal, ต้องใช้มือว่าง, ไม่ต้องมี Proficiency |
+
 ## Snap Turn `APPROVED`
 - Cost: 1 RP
 - เงื่อนไข: มีผู้อื่นทำ action ที่ใช้ ≥ 1 action แล้ว action นั้นสำเร็จผล
@@ -171,3 +182,35 @@ Player บรรยายลักษณะการ improvise → GM ตัด�
 | Pure HP (Armor 0) | รอด round 1 แล้วล้ม round 2 |
 | Armor 1 แหล่ง | รอด ~3 round |
 | Armor 2 แหล่ง | รอด ≥ 3 round แต่ล้มได้ถ้าโดน Attacker รุม |
+
+## Enemy `APPROVED`
+- ใช้ model เดียวกับ character (GM สร้างแบบย่อได้)
+- ระดับ (สมมติ PC และศัตรูอยู่ Tier เดียวกัน):
+
+| ระดับ | เป้าหมาย |
+|---|---|
+| Minion | มาเป็นกลุ่ม, ตายเมื่อโดน 1–2 ครั้ง (HP ต่ำ ไม่มีกฎพิเศษ) |
+| Standard | สู้ได้ ~1 ต่อ 1 กับ PC |
+| Elite | สู้ได้ ~2 PC |
+| Boss | สู้ได้ทั้ง party; มีหลาย turn ต่อ round (แต่ละ turn มีลำดับ Initiative ของตัวเอง) |
+
+- ความยาว combat ที่ตั้งเป้า: ปกติ ~3 round, Boss ~4–5 round
+
+### Enemy benchmark: Tier กลาง (~6 SP) `APPROVED`
+- ทบทวนใหม่หลังออกแบบ content และ character สำเร็จรูปของ campaign 0
+
+PC อ้างอิง (party 4 คน → Balance benchmark):
+
+| PC | Attack Roll | Damage | การโจมตี / round | HP |
+|---|---|---|---|---|
+| Attacker | +5 | d8 + 3 | 2 | ~13 |
+| All rounder | +4 | d8 + 2 | 1.5 | ~13 |
+| Tank | +3 | d8 + 3 | 1 | ~21 (Armor 2, Parry) |
+| Support | +3 | d6 + 1 | 0.5 (ฟื้น HP ~10 / round) | ~11 |
+
+| ระดับ | HP | EC | Armor | Attack Roll | Damage | การโจมตี / round | ผลคำนวณ (ค่าเฉลี่ย) |
+|---|---|---|---|---|---|---|---|
+| Minion | 8 | 12 | 0 | +3 | d6 + 1 | 1 | Attacker โจมตีโดน ~1.2 ครั้งตาย |
+| Standard | 20 | 13 | 1 | +5 | d8 + 3 | 2 | ชนะ PC 1 ตัวใน ~1.3 round, PC ชนะใน ~2 round |
+| Elite | 40 | 14 | 2 | +6 | d10 + 3 | 2 | Attacker + All rounder ชนะใน ~3.2 round, Elite ล้ม 2 PC ใน ~2 round (ไม่นับ Support) |
+| Boss | 75 | 14 | 2 | +6 | d8 + 3 | 4 (2 turn × 2) | party ชนะใน ~4.6 round, Boss ล้ม party ใน ~4.7 round (นับการฟื้นของ Support) |

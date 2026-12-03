@@ -19,7 +19,7 @@
 
 | Resource | ที่มา | การฟื้นฟู |
 |---|---|---|
-| Durability ของอาวุธ | อาวุธที่ใช้ (cost ที่ Art ระบุ รวม −1 จากการโจมตีโดนแล้ว → `combat.md`; Art พลาด = เสีย cost เต็ม) | → `item.md` |
+| Durability ของอาวุธ | อาวุธที่ใช้ (cost ที่ Art ระบุ รวม −1 จากการโจมตีโดนแล้ว → `combat.md`; Art พลาด = เสีย cost เต็ม); Technique ที่ใช้ร่างกาย → ไม่มี durability cost (cost อื่นได้) | → `item.md` |
 | Mana ของ character | Origin skill / Lineage skill set | action ฟื้น Mana (ได้จาก Skill ที่ปลดล็อก Mana) + พักสั้น / พักยาว (ปริมาณต่างกัน) |
 | Mana ของอุปกรณ์ (เช่น คทา ลูกแก้ว) | อุปกรณ์ | ฟื้นเองตามเวลา → GM บอกปริมาณ (story: วัสดุดูดซับ mana จากธรรมชาติ) |
 
