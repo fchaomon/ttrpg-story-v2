@@ -1,13 +1,13 @@
 # Combat flow
 
-## ลำดับ turn (initiative) — `DRAFT`
+## ลำดับ turn (initiative) — `APPROVED`
 - เข้า combat → ทุกตัวละครจั่ว check card 1 ใบด้วย **ญาณ** (ญาณ + เลขบน card, +3 ถ้าสายญาณ)
 - ผลสูงได้เล่นก่อน ใช้ลำดับนี้ทั้ง combat
 - ผลเท่ากัน → ญาณสูงกว่าได้ก่อน / ญาณเท่ากัน → ฝ่ายผู้เล่นได้ก่อน
 - จั่วแล้วใส่ card กลับแล้วสับ deck
 - Physical: เรียง character card ตามลำดับบนโต๊ะ
 
-## Turn และ AP — `DRAFT`
+## Turn และ AP — `APPROVED`
 - ทุกตัวละครมี **2 AP** คืนเต็มเมื่อเริ่ม turn ตัวเอง
 - AP ไม่เพิ่มถาวร (ไม่ขึ้นกับ level) แต่เพิ่มชั่วคราวได้จากความสามารถพิเศษหรือโอกาสพิเศษ
 
@@ -22,27 +22,27 @@
 - ทางเลือกต่อ turn (ไม่นับ free/reaction): Slow / Fast → Normal / Fast → Fast / Normal อย่างเดียว
 - ตั้งใจ: ยืนตีอยู่กับที่ด้วย normal action ใช้แค่ 1 AP — AP ที่ 2 มีค่าเมื่อมีการเดินหรือ fast action
 
-## การเดิน — `DRAFT`
+## การเดิน — `APPROVED`
 - เป็น fast action: 4 ช่อง (ดู [11-range-movement.md](11-range-movement.md))
 
-## โจมตีพื้นฐาน — `DRAFT`
+## โจมตีพื้นฐาน — `APPROVED`
 - normal action ไม่ต้องมี card
-- ใช้สถานะและ damage ตามอาวุธที่ถืออยู่ (ตัวเลขอาวุธ: หัวข้อ 13)
+- ใช้คุณลักษณะและ damage ตามอาวุธที่ถืออยู่ (ตัวเลขอาวุธ: หัวข้อ 13)
 - hit / dodge / impact ตามปกติ
 
-## Reaction พื้นฐาน — `DRAFT`
+## Reaction พื้นฐาน — `APPROVED`
 - **โจมตีฉวยโอกาส:** 1 RP เมื่อศัตรูเดินออกจากช่องที่ติดกับตัวเอง ตีแบบโจมตีพื้นฐานด้วยอาวุธระยะประชิด (ดู [11-range-movement.md](11-range-movement.md))
 
-## อาวุธมือรอง — `DRAFT`
+## อาวุธมือรอง — `APPROVED`
 - โจมตีด้วยอาวุธมือรองเป็น fast action
 - damage ลด 1 ระดับจากอาวุธนั้น (ต่ำสุด 1)
 
-## Dodge — `DRAFT`
+## Dodge — `APPROVED`
 - dodge ฟรีเสมอ ไม่ใช้ RP: ถูกโจมตีเมื่อไรก็จั่ว dodge check ได้
 - ถือโล่ → ใช้เลขของโล่แทนการจั่วได้
 - RP ใช้กับ reaction card เท่านั้น (เช่น ปัดป้อง, สวนกลับ)
 
-## Action card ในมือและ cooldown — `DRAFT`
+## Action card ในมือและ cooldown — `APPROVED`
 - action card ใน loadout ถือไว้ในมือ
 - ใช้ card ที่ไม่มี cooldown → ยังอยู่ในมือ
 - ใช้ card ที่มี cooldown → วางบนโต๊ะ หมุนทิศตามจำนวน turn ที่ต้องรอ:
@@ -56,7 +56,7 @@
 - เริ่ม turn ตัวเอง → หมุน card ที่วางอยู่ทวนเข็ม 1 ครั้ง
 - หมุนกลับมาตั้งตรง → เก็บเข้ามือ ใช้ได้อีก
 
-## Loadout — `DRAFT`
+## Loadout — `APPROVED`
 - เลือก action card ก่อนเข้า combat จำนวนตาม Loadout (ผูกกับปัญญา ตัวเลขรอหัวข้อ 7)
 - action card จาก item ที่สวมใส่อยู่ไม่นับใน loadout
 - Interactive action (ไม่ต้องมี card) ใช้ได้เสมอ GM ตัดสินว่าเป็น fast หรือ normal
@@ -64,7 +64,7 @@
   - concept: พยายามนึกทบทวนกระบวนท่าที่ลืมไปแล้ว
   - เปลี่ยนออกได้เฉพาะ card ที่อยู่ในมือ (ไม่ใช่ card ที่ติด cooldown)
 
-## ชิงจังหวะ / Intercept — `DRAFT`
+## ชิงจังหวะ / Intercept — `APPROVED`
 - เมื่อตัวละครใดทำ action เสร็จ (รวม fast action กลาง turn) ตัวละครอื่นประกาศชิงจังหวะได้ โดยใช้ **1 RP**
 - ประกาศได้เฉพาะตัวละครที่ยังไม่ได้เล่นใน round นั้น และมี RP เหลือ
 - เข้า turn พิเศษของตัวเองทันที:

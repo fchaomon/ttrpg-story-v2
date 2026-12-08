@@ -5,14 +5,14 @@
 
 | Card | เทียบกับผู้เล่น | ข้อมูล |
 |---|---|---|
-| Monster card | Character card | สถานะพื้นฐาน + resource ต่างๆ |
+| Monster card | Character card | คุณลักษณะ + resource ต่างๆ |
 | Monster skill card | Skill card | skill ที่มาเป็นชุดกับ monster card |
 | Monster action card | Action card | action ที่มาเป็นชุดกับ monster card |
 
 ## Monster card — `DRAFT`
-- resource ทุกค่า (HP, RP, Stamina ฯลฯ) **พิมพ์ตัวเลขตรงๆ** ไม่คำนวณจากสถานะพื้นฐาน
+- resource ทุกค่า (HP, RP, Stamina ฯลฯ) **พิมพ์ตัวเลขตรงๆ** ไม่คำนวณจากคุณลักษณะ
 - monster ใช้ action/reaction พื้นฐานที่ไม่ต้องมี card ได้เหมือนตัวละคร: เดิน, โจมตีพื้นฐาน, โจมตีฉวยโอกาส, dodge, interactive action
-- monster card ระบุค่าของโจมตีพื้นฐานเอง (damage, ระยะ, สถานะที่ใช้) แทนการอ้างอิงอาวุธ
+- monster card ระบุค่าของโจมตีพื้นฐานเอง (damage, ระยะ, คุณลักษณะที่ใช้) แทนการอ้างอิงอาวุธ
 
 ## Monster ชนิดเดียวกันหลายตัว — `DRAFT`
 - ใช้ card ชุดเดียวร่วมกัน แยกตัวด้วยหมายเลขบน standee, HP token แยกตามหมายเลข
@@ -27,7 +27,7 @@
 ## ระดับ monster — `DRAFT`
 - ตัวเลขเป็นค่าอ้างอิงตั้งต้น ปรับหลัง playtest
 
-| ระดับ | HP | สถานะโจมตี | damage | ลักษณะ | แต้ม encounter |
+| ระดับ | HP | คุณลักษณะที่ใช้โจมตี | damage | ลักษณะ | แต้ม encounter |
 |---|---|---|---|---|---|
 | ลูกกระจ๊อก | 1 (โดนครั้งเดียวล้ม) | 1–2 | 2 | มาเป็นฝูง, action 1 ใบ | 1 |
 | ปกติ | 5–7 | 2–3 | 2–3 | เทียบผู้เล่น 1 คน | 2 |

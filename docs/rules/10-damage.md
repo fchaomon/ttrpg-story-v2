@@ -1,6 +1,6 @@
 # Damage, HP และเครื่องป้องกัน
 
-## ระดับ damage — `DRAFT`
+## ระดับ damage — `APPROVED`
 
 | 1 | 2 | 3 | 4 | 5 ขึ้นไป |
 |---|---|---|---|---|
@@ -11,14 +11,14 @@
   - สายโจมตี: รุนแรง (3)
   - สาหัส (4) ขึ้นไป: ต้องตั้งใจทำ combo หรือดวงดี (impact / critical)
 
-## การคำนวณ damage — `DRAFT`
+## การคำนวณ damage — `APPROVED`
 1. damage บน action card
 2. impact check (ดู [03-check.md](03-check.md)): + impact / critical success x2 / critical fail = 1
 3. ลบด้วยเกราะแบบลด damage (ถ้ามี — หายาก)
 4. damage ต่ำสุดเมื่อโดนคือ 1
 5. หัก HP สำรองจากเกราะก่อน ที่เหลือหัก HP
 
-## HP — `DRAFT`
+## HP — `APPROVED`
 - **HP = 4 + พละ**
 
 | พละ | 0 | 1 | 2 | 3 | 4 |
@@ -30,12 +30,12 @@
   - พละ 0 ล้มได้จาก รุนแรง + เล็กน้อย หรือสาหัสครั้งเดียว → สายพละต้องคอยปกป้อง
 - Physical: HP เป็น card วางเป็นแถว โดนเท่าไรคว่ำเท่านั้น
 
-## เครื่องป้องกัน — `DRAFT`
+## เครื่องป้องกัน — `APPROVED`
 - เกราะมี 2 แบบ: HP สำรอง (ทั่วไป) และลด damage (หายาก) — ดู [13-equipment.md](13-equipment.md)
 - โล่: เลือกใช้เลขโล่แทนการจั่ว dodge
 - HP เป็นราคา (ดู [07-resource.md](07-resource.md)) ไม่ผ่านเกราะทั้ง 2 แบบ
 
-## เมื่อ HP หมด — `DRAFT`
+## เมื่อ HP หมด — `APPROVED`
 - **HP 0 → ล้ม:** ทำ action, reaction, dodge ไม่ได้ (ถูกโจมตีโดนเสมอ)
 - วาง **token ใกล้ตาย 3 อัน** บน character card
   - ต้น turn ตัวเองระหว่างล้ม → เอาออก 1 อัน
