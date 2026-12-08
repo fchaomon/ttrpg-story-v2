@@ -22,7 +22,15 @@
 - ทางเลือกต่อ turn (ไม่นับ free/reaction): Slow / Fast → Normal / Fast → Fast / Normal อย่างเดียว
 
 ## การเดิน — `DRAFT`
-- เป็น fast action (ระยะรอหัวข้อ 11)
+- เป็น fast action: 4 ช่อง (ดู [11-range-movement.md](11-range-movement.md))
+
+## โจมตีพื้นฐาน — `DRAFT`
+- normal action ไม่ต้องมี card
+- ใช้สถานะและ damage ตามอาวุธที่ถืออยู่ (ตัวเลขอาวุธ: หัวข้อ 13)
+- hit / dodge / impact ตามปกติ
+
+## Reaction พื้นฐาน — `DRAFT`
+- **โจมตีฉวยโอกาส:** 1 RP เมื่อศัตรูเดินออกจากช่องที่ติดกับตัวเอง ตีแบบโจมตีพื้นฐานด้วยอาวุธระยะประชิด (ดู [11-range-movement.md](11-range-movement.md))
 
 ## อาวุธมือรอง — `DRAFT`
 - โจมตีด้วยอาวุธมือรองเป็น fast action

@@ -50,7 +50,7 @@
 | HP | 4 + พละ (พละ 0 → 4, พละ 4 → 8) ดู [10-damage.md](10-damage.md) |
 | RP | 1 + ญาณ (1–5) — balance ผ่านราคา RP บน reaction card (reaction แรงใช้ RP มาก) |
 | Loadout | 3 + ปัญญา (3–7) |
-| Stamina | 2 — ไม่ขึ้นกับสถานะพื้นฐาน เพิ่มผ่าน level และ skill (ดู [07-resource.md](07-resource.md)) |
+| Stamina | 2 — ไม่ขึ้นกับสถานะพื้นฐาน เพิ่มผ่าน skill เท่านั้น (ดู [07-resource.md](07-resource.md)) |
 
 - บารมีไม่คุม resource ใด มีผลใน combat ผ่าน action card เท่านั้น
 
