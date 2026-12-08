@@ -20,6 +20,7 @@
 | Reaction | RP | ✗ — ใช้ใน turn ตัวเองหรือคนอื่นได้ ตามเงื่อนไขบน action card |
 
 - ทางเลือกต่อ turn (ไม่นับ free/reaction): Slow / Fast → Normal / Fast → Fast / Normal อย่างเดียว
+- ตั้งใจ: ยืนตีอยู่กับที่ด้วย normal action ใช้แค่ 1 AP — AP ที่ 2 มีค่าเมื่อมีการเดินหรือ fast action
 
 ## การเดิน — `DRAFT`
 - เป็น fast action: 4 ช่อง (ดู [11-range-movement.md](11-range-movement.md))
